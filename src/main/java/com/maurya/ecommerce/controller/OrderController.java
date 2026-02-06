@@ -11,9 +11,7 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/api/order")
 @RequiredArgsConstructor
 public class OrderController {
-
     private final OrderService orderService;
-
 
     @PostMapping
     public ResponseEntity<OrderResponse> createOrder(@RequestHeader("X-USER-ID") String userId) {
